@@ -1,0 +1,6 @@
+campus
+campus.exe
+tests
+tests.exe
+*.o
+.vscode/
