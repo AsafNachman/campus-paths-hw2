@@ -2,6 +2,7 @@
 #include "doctest.h"
 
 #include <algorithm>
+#include <bitset>
 #include <limits>
 #include <map>
 #include <numeric>
@@ -108,7 +109,7 @@ static long long bruteForceMSTWeight(const Graph& graph) {
     REQUIRE(m <= 16);
     long long best = std::numeric_limits<long long>::max();
     for (int mask = 0; mask < (1 << m); ++mask) {
-        if (__builtin_popcount(mask) != n - 1) continue;
+        if (static_cast<int>(std::bitset<32>(mask).count()) != n - 1) continue;
         DisjointSets sets(n);
         bool acyclic = true;
         long long sum = 0;

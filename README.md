@@ -1,9 +1,9 @@
 # HW2 – Campus Path Network (Prim + Dijkstra)
 
 ## Team
-- Asaf Nachman
-- Roi <last name>
-- Eliran <last name>
+- Asaf Nachman (אסף נחמן)
+- רואי חטמוב
+- אלירן קינן
 
 ## Contents
 | File | Purpose |
