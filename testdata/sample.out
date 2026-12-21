@@ -1,0 +1,8 @@
+MST
+5 3
+C D 1
+A B 2
+B C 2
+DIJKSTRA
+4 2
+A C D
